@@ -19,6 +19,8 @@
 
 ---
 
+<!--
+
 ## 📌 Featured Projects
 
 - [Profitability Analysis Recovery Initiative](https://github.com/shubha-pandey/Profitability-Analysis-Recovery-Initiative)
@@ -26,10 +28,13 @@
 - [Python](https://github.com/shubha-pandey/Python)
 
 ---
+-->
+
 
 ## 🌐 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/shubhapandey)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubha.pandey214@gmail.com)
 
 ---
 
